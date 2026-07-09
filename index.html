@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sabor & Coctel | Restaurante</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="top-bar">
+      <div class="brand">
+        <img class="brand-icon" src="imagenes/log.png" alt="Logo del restaurante Sabor & Coctel" />
+        <div>
+          <h1>Sabor & Coctel</h1>
+          <p>Restobar gourmet & experiencias</p>
+        </div>
+      </div>
+      <nav class="main-nav">
+        <a href="inicio.html">Inicio</a>
+        <a href="menu.html">Menú</a>
+        <a href="bar.html">Bar</a>
+        <a href="reservas.html">Reservas</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+    </div>
+    <div class="audio-player">
+      <audio controls>
+        <source src="audios/ikoliks_aj-background-music-320427.mp3" type="audio/mpeg" />
+        Tu navegador no soporta audio.
+      </audio>
+    </div>
+    <section class="hero" id="inicio">
+      <div class="hero-text">
+        <span>Bienvenido a la experiencia</span>
+        <h2>Sabores únicos y cócteles artesanales</h2>
+        <p>Descubre un ambiente elegante con platos gourmet, bebidas exclusivas y un servicio impecable.</p>
+        <a href="#reservas" class="btn-primary">Reserva tu mesa</a>
+      </div>
+      <div class="hero-media">
+        <img src="imagenes/plato-y-coctel.jpg" alt="Restaurante elegante" />
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="cards-grid">
+      <article class="card">
+        <img src="imagenes/cocteles.jpg" alt="Cocteles especiales de la casa" />
+        <h3>Cocteles especiales</h3>
+        <p>Cocteles artesanales preparados con ingredientes frescos para una experiencia inolvidable.</p>
+        <button class="btn-secondary">Ver Menú</button>
+      </article>
+      <article class="card">
+        <img src="imagenes/gourmet.jpg" alt="Platos gourmet de la casa" />
+        <h3>Platos gourmet</h3>
+        <p>Degusta combinaciones gourmet creadas por nuestros chefs con ingredientes selectos.</p>
+        <button class="btn-secondary">Explorar</button>
+      </article>
+      <article class="card">
+        <img src="imagenes/res.png" alt="Ambiente único y relajante" />
+        <h3>Ambiente único</h3>
+        <p>Relájate en un espacio elegante y acogedor, perfecto para ocasiones especiales.</p>
+        <button class="btn-secondary">Reservar mesa</button>
+      </article>
+    </section>
+
+    <section class="section-title">
+      <h2>Los más pedidos</h2>
+    </section>
+
+    <section class="featured-grid">
+      <article class="featured-card">
+        <img src="imagenes/margarita.jpg" alt="Margarita clásica de alta calidad" />
+        <div class="featured-content">
+          <h3>Margarita Clásica</h3>
+          <p>Tequila, triple sec y jugo de limón fresco para un sabor equilibrado.</p>
+          <span class="price">S/ 18.99</span>
+          <button class="btn-tertiary">Comprar</button>
+        </div>
+      </article>
+      <article class="featured-card">
+        <img src="imagenes/bbq.jpg" alt="Alitas BBQ con sabores intensos" />
+        <div class="featured-content">
+          <h3>Alitas BBQ</h3>
+          <p>Jugosas y doradas, servidas con salsa BBQ casera y verduras crujientes.</p>
+          <span class="price">S/ 20.99</span>
+          <button class="btn-tertiary">Comprar</button>
+        </div>
+      </article>
+      <article class="featured-card">
+        <img src="imagenes/cocteldelacasa.jpg" alt="Coctel de la casa con sabores únicos+" />
+        <div class="featured-content">
+          <h3>Coctel de la Casa</h3>
+          <p>Una mezcla cítrica y floral que destaca por su presentación y aroma.</p>
+          <span class="price">S/ 17.99</span>
+          <button class="btn-tertiary">Comprar</button>
+        </div>
+      </article>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="menu-text">
+        <h2>Menú destacado</h2>
+        <p>Un recorrido gastronómico con entradas, platos principales y especialidades del chef.</p>
+      </div>
+      <table class="menu-table">
+        <thead>
+          <tr>
+            <th>Platillo</th>
+            <th>Descripción</th>
+            <th>Precio</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Tartar de Atún</td>
+            <td>Atún fresco, aguacate y aderezo cítrico.</td>
+            <td>S/ 24.50</td>
+          </tr>
+          <tr>
+            <td>Risotto de Champiñones</td>
+            <td>Arroz cremoso con champiñones silvestres y parmesano.</td>
+            <td>S/ 22.90</td>
+          </tr>
+          <tr>
+            <td>Filete a la Parrilla</td>
+            <td>Corte premium con salsa de vino y papas rostizadas.</td>
+            <td>S/ 29.90</td>
+          </tr>
+          <tr>
+            <td>Ensalada del Chef</td>
+            <td>Mix de hojas, frutas frescas y vinagreta de miel.</td>
+            <td>S/ 19.80</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="multimedia-section" id="bar">
+      <div class="multimedia-item">
+        <div class="video-wrapper">
+          <h2>Videos del local</h2>
+          <div class="video-gallery">
+            <video autoplay loop muted playsinline>
+              <source src="videos/1056-142621450.mp4" type="video/mp4" />
+              Tu navegador no soporta este video.
+            </video>
+            <video autoplay loop muted playsinline>
+              <source src="videos/11619-231571922.mp4" type="video/mp4" />
+              Tu navegador no soporta este video.
+            </video>
+            <video autoplay loop muted playsinline>
+              <source src="videos/227128.mp4" type="video/mp4" />
+              Tu navegador no soporta este video.
+            </video>
+            <video autoplay loop muted playsinline>
+              <source src="videos/35871-409042300.mp4" type="video/mp4" />
+              Tu navegador no soporta este video.
+            </video>
+          </div>
+        </div>
+      </div>
+      <div class="multimedia-item form-panel" id="reservas">
+        <div class="card-form reservation-form">
+          <h2>Reserva tu mesa</h2>
+          <form id="bookingForm" aria-labelledby="bookingFormTitle">
+            <h3 id="bookingFormTitle" class="visually-hidden">Formulario de reserva</h3>
+            <label for="name">Nombre completo</label>
+            <input id="name" type="text" name="name" required placeholder="Tu nombre" />
+            <label for="email">Correo electrónico</label>
+            <input id="email" type="email" name="email" required placeholder="correo@ejemplo.com" />
+            <label for="datetime">Fecha y hora</label>
+            <input id="datetime" type="datetime-local" name="datetime" required />
+            <label for="guests">Personas</label>
+            <select id="guests" name="guests" required>
+              <option value="">Selecciona</option>
+              <option value="2">2 personas</option>
+              <option value="4">4 personas</option>
+              <option value="6">6 personas</option>
+              <option value="8">8 personas</option>
+            </select>
+            <button type="submit" class="btn-primary">Enviar reserva</button>
+          </form>
+        </div>
+        <div class="card-form contact-form" id="contacto">
+          <h2>Contáctanos</h2>
+          <form id="contactForm" aria-labelledby="contactFormTitle">
+            <h3 id="contactFormTitle" class="visually-hidden">Formulario de contacto</h3>
+            <label for="subject">Asunto</label>
+            <input id="subject" type="text" name="subject" required placeholder="¿En qué podemos ayudarte?" />
+            <label for="message">Mensaje</label>
+            <textarea id="message" name="message" rows="5" required placeholder="Escribe tu mensaje"></textarea>
+            <button type="submit" class="btn-primary">Enviar mensaje</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-col">
+      <h3>Dirección</h3>
+      <p>Terrazos 1767, San Juan de Lurigancho</p>
+      <p>Tel: +51 985151467</p>
+    </div>
+    <div class="footer-col">
+      <h3>Horario</h3>
+      <p>Lunes a Domingo</p>
+      <p>18:00 - 01:00</p>
+    </div>
+    <div class="footer-col social-links">
+      <h3>Síguenos</h3>
+      <a href="#">Instagram</a>
+      <a href="#">Facebook</a>
+      <a href="#">Email</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
